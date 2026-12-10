@@ -26,7 +26,7 @@ export default class RestartToPreferences extends ExtensionPreferences {
         window._settings = settings;
 
         // Available and blacklisted entries
-        const entries = Array.from((await getBootEntries()).values());
+        const entries = Array.from((await getBootEntries().catch(() => new Map())).values());
         const blacklist = settings.get_strv('blacklist');
 
         // Create one settings row for each entry

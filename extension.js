@@ -5,7 +5,7 @@ import GLib from 'gi://GLib';
 import Gio from 'gi://Gio';
 import {Extension, gettext as _} from 'resource:///org/gnome/shell/extensions/extension.js';
 
-import {getBootEntries} from './efi.js';
+import {findEfibootmgr, getBootEntries} from './efi.js';
 
 Gio._promisify(Gio.Subprocess.prototype, 'communicate_utf8_async');
 Gio._promisify(Gio.Subprocess.prototype, 'wait_async');
@@ -13,7 +13,7 @@ Gio._promisify(Gio.Subprocess.prototype, 'wait_async');
 export default class RestartTo extends Extension {
     async restartTo(id) {
         const proc = Gio.Subprocess.new(
-            ['/usr/bin/env', 'pkexec', 'efibootmgr', '--bootnext', id],
+            ['/usr/bin/env', 'pkexec', findEfibootmgr(), '--bootnext', id],
             Gio.SubprocessFlags.NONE
         );
         await proc.wait_async(null);
@@ -26,7 +26,7 @@ export default class RestartTo extends Extension {
         } catch (e) {
             console.warn(e);
             const proc = Gio.Subprocess.new(
-                ['/usr/bin/env', 'pkexec', 'efibootmgr', '--delete-bootnext'],
+                ['/usr/bin/env', 'pkexec', findEfibootmgr(), '--delete-bootnext'],
                 Gio.SubprocessFlags.NONE
             );
             await proc.wait_async(null);
@@ -57,7 +57,7 @@ export default class RestartTo extends Extension {
                     });
                 }
             }
-        });
+        }).catch(e => console.warn(e));
     }
 
     addMenuItem() {
