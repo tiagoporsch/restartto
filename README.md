@@ -20,4 +20,6 @@ polkit.addRule(function(action, subject) {
 });
 ```
 
-This rule allows every user in the group `wheel` to run `efibootmgr` using `pkexec` without typing their password. Note that depending on your distribution, the default sudo group is not `wheel`, but `sudo` or something else, so you'll need to change the rule accordingly.
+This rule allows every user in the group `wheel` to run `efibootmgr` using `pkexec` without typing their password.
+Note that depending on your distribution, the default sudo group is not `wheel`, but `sudo` or something else, so you'll need to change the rule accordingly.
+Also note that the path to `efibootmgr` could be different, so run `which efibootmgr` and adjust accordingly.
