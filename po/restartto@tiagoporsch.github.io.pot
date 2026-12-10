@@ -26,9 +26,9 @@ msgid "General"
 msgstr ""
 
 #: prefs.js:19
-msgid "Blacklist"
+msgid "Boot Entries"
 msgstr ""
 
 #: prefs.js:20
-msgid "Hide boot entries"
+msgid "Show boot entries in the menu"
 msgstr ""

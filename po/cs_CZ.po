@@ -27,9 +27,9 @@ msgid "General"
 msgstr "Obecné"
 
 #: prefs.js:19
-msgid "Blacklist"
-msgstr "Blacklist"
+msgid "Boot Entries"
+msgstr "Bootovací položky"
 
 #: prefs.js:20
-msgid "Hide boot entries"
-msgstr "Skrýt položky v bootovací nabídce"
+msgid "Show boot entries in the menu"
+msgstr "Zobrazit bootovací položky v nabídce"

@@ -27,9 +27,9 @@ msgid "General"
 msgstr "Général"
 
 #: prefs.js:19
-msgid "Blacklist"
-msgstr "Liste noire"
+msgid "Boot Entries"
+msgstr "Entrées d'amorçage"
 
 #: prefs.js:20
-msgid "Hide boot entries"
-msgstr "Masquer les entrées d'amorçage"
+msgid "Show boot entries in the menu"
+msgstr "Afficher les entrées d'amorçage dans le menu"

@@ -27,9 +27,9 @@ msgid "General"
 msgstr "通用"
 
 #: prefs.js:19
-msgid "Blacklist"
-msgstr "黑名单"
+msgid "Boot Entries"
+msgstr "启动项"
 
 #: prefs.js:20
-msgid "Hide boot entries"
-msgstr "隐藏启动项"
+msgid "Show boot entries in the menu"
+msgstr "在菜单中显示启动项"

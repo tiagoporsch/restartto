@@ -27,9 +27,9 @@ msgid "General"
 msgstr "Algemeen"
 
 #: prefs.js:19
-msgid "Blacklist"
-msgstr "Zwarte lijst"
+msgid "Boot Entries"
+msgstr "Boot-entries"
 
 #: prefs.js:20
-msgid "Hide boot entries"
-msgstr "Verberg boot-entries"
+msgid "Show boot entries in the menu"
+msgstr "Toon boot-entries in het menu"

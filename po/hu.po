@@ -28,9 +28,9 @@ msgid "General"
 msgstr "Általános"
 
 #: prefs.js:19
-msgid "Blacklist"
-msgstr "Feketelista"
+msgid "Boot Entries"
+msgstr "Rendszerindítási elemek"
 
 #: prefs.js:20
-msgid "Hide boot entries"
-msgstr "Elrejtendő rendszerindítási elemek kiválasztása"
+msgid "Show boot entries in the menu"
+msgstr "Rendszerindítási elemek megjelenítése a menüben"

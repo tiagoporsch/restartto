@@ -26,9 +26,9 @@ msgid "General"
 msgstr "Загальні"
 
 #: prefs.js:19
-msgid "Blacklist"
-msgstr "Список виключень"
+msgid "Boot Entries"
+msgstr "Записи завантаження"
 
 #: prefs.js:20
-msgid "Hide boot entries"
-msgstr "Приховати записи завантаження"
+msgid "Show boot entries in the menu"
+msgstr "Показувати записи завантаження в меню"

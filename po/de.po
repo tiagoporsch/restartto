@@ -20,3 +20,12 @@ msgstr ""
 #: extension.js:47
 msgid "Restart To..."
 msgstr "Neustart zu ..."
+
+msgid "General"
+msgstr "Allgemein"
+
+msgid "Boot Entries"
+msgstr "Booteinträge"
+
+msgid "Show boot entries in the menu"
+msgstr "Booteinträge im Menü anzeigen"

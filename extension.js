@@ -92,14 +92,17 @@ export default class RestartTo extends Extension {
             this.addMenuItem();
         }
 
-        this.settings.connect('changed::blacklist', (settings, key) => {
-            this.updateMenuEntries()
+        this.settingsChangedId = this.settings.connect('changed::blacklist', () => {
+            this.updateMenuEntries();
         });
     }
 
     disable() {
+        this.settings.disconnect(this.settingsChangedId);
+        this.settingsChangedId = null;
+        this.settings = null;
         this.proxy = null;
-        this.menuItem.destroy();
+        this.menuItem?.destroy();
         this.menuItem = null;
         if (this.sourceId) {
             GLib.Source.remove(this.sourceId);

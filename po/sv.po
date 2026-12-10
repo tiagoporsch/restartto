@@ -27,9 +27,9 @@ msgid "General"
 msgstr "Allmänt"
 
 #: prefs.js:19
-msgid "Blacklist"
-msgstr "Svartlista"
+msgid "Boot Entries"
+msgstr "Uppstartsposter"
 
 #: prefs.js:20
-msgid "Hide boot entries"
-msgstr "Dölj uppstartsposter"
+msgid "Show boot entries in the menu"
+msgstr "Visa uppstartsposter i menyn"
