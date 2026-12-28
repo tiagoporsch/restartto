@@ -6,5 +6,14 @@
       <summary>Blacklist</summary>
       <description>Which entries to hide from the `Restart to...` menu</description>
     </key>
+    <key name="menu-position" type="s">
+      <choices>
+        <choice value="after-restart"/>
+        <choice value="before-log-out"/>
+      </choices>
+      <default>'after-restart'</default>
+      <summary>Menu position</summary>
+      <description>Where to place the `Restart to...` item in the power menu</description>
+    </key>
   </schema>
 </schemalist>

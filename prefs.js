@@ -1,5 +1,6 @@
 import Gio from 'gi://Gio';
 import Adw from 'gi://Adw';
+import Gtk from 'gi://Gtk';
 import GLib from 'gi://GLib';
 
 import {ExtensionPreferences, gettext as _} from 'resource:///org/gnome/Shell/Extensions/js/extensions/prefs.js';
@@ -46,5 +47,21 @@ export default class RestartToPreferences extends ExtensionPreferences {
             });
             group.add(row);
         }
+
+        const menuGroup = new Adw.PreferencesGroup({
+          title: _('Menu'),
+        });
+        page.add(menuGroup);
+
+        const positions = ['after-restart', 'before-log-out'];
+        const positionRow = new Adw.ComboRow({
+            title: _('Position in the power menu'),
+            model: Gtk.StringList.new([_('After Restart'), _('Before Log Out')]),
+            selected: positions.indexOf(settings.get_string('menu-position')),
+        });
+        positionRow.connect('notify::selected', () => {
+            settings.set_string('menu-position', positions[positionRow.selected]);
+        });
+        menuGroup.add(positionRow);
     }
 }

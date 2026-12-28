@@ -6,6 +6,10 @@
 
 - efibootmgr
 
+## Position
+
+By default, the item is placed after Restart in the power menu. It can be moved before Log Out instead in the extension's preferences.
+
 ## Passwordless
 
 If you don't want to type your password every time you want to reboot somewhere else, create a rule in the directory `/etc/polkit-1/rules.d`, such as `50-efibootmgr.rules`, and write the following:
