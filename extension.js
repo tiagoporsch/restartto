@@ -89,13 +89,14 @@ export default class RestartTo extends Extension {
     enable() {
         this.settings = this.getSettings();
 
-        this.proxy = Gio.DBusProxy.makeProxyWrapper(`<node>
+        const LoginManagerProxy = Gio.DBusProxy.makeProxyWrapper(`<node>
           <interface name="org.freedesktop.login1.Manager">
             <method name="SetRebootToFirmwareSetup">
               <arg type="b" direction="in"/>
             </method>
           </interface>
-        </node>`)(
+        </node>`);
+        this.proxy = new LoginManagerProxy(
             Gio.DBus.system,
             'org.freedesktop.login1',
             '/org/freedesktop/login1',
